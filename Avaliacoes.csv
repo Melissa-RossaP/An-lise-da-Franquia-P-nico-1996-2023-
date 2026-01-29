@@ -1,0 +1,13 @@
+id,filme_id,fonte,nota,tipo
+1,1,RottenTomatoes,78.0,critica
+2,1,IMDb,7.3,publico
+3,2,RottenTomatoes,83.0,critica
+4,2,IMDb,6.9,publico
+5,3,RottenTomatoes,41.0,critica
+6,3,IMDb,5.7,publico
+7,4,RottenTomatoes,60.0,critica
+8,4,IMDb,6.2,publico
+9,5,RottenTomatoes,76.0,critica
+10,5,IMDb,6.3,publico
+11,6,RottenTomatoes,77.0,critica
+12,6,IMDb,6.6,publico
