@@ -1,0 +1,1 @@
+# An-lise-da-Franquia-P-nico-1996-2023-
